@@ -1,0 +1,377 @@
+CEOT SHORT PUBLIC SUMMARY
+
+Title:
+A Short Introduction to Conditional Economic Order Theory
+
+Full Project Title:
+Profit Is Not Enough:
+Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order
+
+Author:
+Htet Ko Ko Naing
+
+ORCID:
+0009-0000-6140-0495
+
+Email:
+nanglieng17@gmail.com
+
+Date:
+2026-05-24
+
+
+============================================================
+1. WHAT IS CONDITIONAL ECONOMIC ORDER THEORY?
+============================================================
+
+Conditional Economic Order Theory, or CEOT, is a framework for asking a simple but often overlooked question:
+
+After profit is achieved, what happens next?
+
+Most economic analysis treats profit as a key sign of success. CEOT does not reject profit. Instead, it argues that profit is necessary but not sufficient.
+
+A business, market, or institution may become profitable in the short term while damaging the very conditions that make future cooperation possible. Profit can create durable order, but it can also create distrust, manipulation, domination, fragility, or institutional backlash.
+
+CEOT studies the transition from gain to order.
+
+Its central question is:
+
+When does profit become durable economic order, and when does it become distrust tax?
+
+
+============================================================
+2. THE CORE IDEA
+============================================================
+
+CEOT argues that economic success should not be judged only by immediate profit.
+
+The deeper test is whether profit preserves:
+
+- trust,
+- cooperation,
+- fair participation,
+- institutional credibility,
+- future opportunity,
+- and the ability of the system to renew itself after stress.
+
+A profit is more durable when it strengthens future cooperation.
+
+A profit is less durable when it is gained by hiding risk, shifting costs, manipulating information, suppressing voice, or weakening institutions.
+
+
+============================================================
+3. TRUST CAPITAL
+============================================================
+
+Trust Capital is the stored expectation that future cooperation is safe enough to continue.
+
+It is not merely goodwill. It has economic effects.
+
+When Trust Capital is high:
+
+- people cooperate more easily,
+- monitoring costs fall,
+- contracts can be simpler,
+- customers return,
+- workers stay,
+- partners take risks together,
+- and institutions recover faster from shocks.
+
+Trust Capital is built through repeated reliability, credible correction, fair dealing, and visible responsibility.
+
+
+============================================================
+4. DISTRUST TAX
+============================================================
+
+Distrust Tax is the hidden or visible cost created when trust is damaged.
+
+Distrust Tax may appear as:
+
+- lawsuits,
+- regulatory penalties,
+- monitoring costs,
+- compliance burdens,
+- customer churn,
+- employee exit,
+- risk premiums,
+- reputational damage,
+- stricter contracts,
+- political backlash,
+- or institutional loss of legitimacy.
+
+A firm may make profit today but create a larger Distrust Tax tomorrow.
+
+CEOT asks whether profit reduces or increases future cooperation costs.
+
+
+============================================================
+5. ACCUMULATED OPTIONALITY
+============================================================
+
+Accumulated Optionality means stored future choice.
+
+Capital is not only money. Capital can become the power to choose later.
+
+When accumulated optionality is used well, it allows:
+
+- investment,
+- resilience,
+- innovation,
+- crisis recovery,
+- and institutional renewal.
+
+When accumulated optionality becomes concentrated and uncontestable, it may become domination.
+
+In CEOT, capital has two possible paths:
+
+1. Renewal capacity
+2. Domination capacity
+
+The difference depends on whether power remains accountable, contestable, and institutionally constrained.
+
+
+============================================================
+6. TRUST-BUILDING PROFIT VS TRUST-CONSUMING PROFIT
+============================================================
+
+CEOT distinguishes two kinds of profit.
+
+Trust-building profit:
+
+This is profit gained through quality, reliability, transparency, correction, fair dealing, and credible commitment.
+
+It strengthens future cooperation.
+
+Trust-consuming profit:
+
+This is profit gained or protected through concealment, manipulation, hidden risk, regulatory deception, exploitation, or delayed correction.
+
+It may produce short-term gain but increases future Distrust Tax.
+
+This distinction is one of CEOT's most important contributions.
+
+The theory does not say all profit is bad. It says the method by which profit is gained matters.
+
+
+============================================================
+7. WHY PROFIT IS NOT ENOUGH
+============================================================
+
+Profit can answer:
+
+Did the actor gain?
+
+But it does not fully answer:
+
+Was trust preserved?
+Were future choices expanded or closed?
+Were risks hidden or responsibly handled?
+Were losses shifted downward?
+Did the system become more durable or more fragile?
+Did success create cooperation or resentment?
+Did institutions become stronger or weaker?
+
+CEOT argues that durable economic order requires more than gain.
+
+It requires profit to pass through trust, fairness, constraint, renewal, and institutional credibility.
+
+
+============================================================
+8. FOUR PRELIMINARY CASES
+============================================================
+
+The CEOT working paper includes preliminary comparative evidence from four corporate crisis cases.
+
+These cases are not statistical proof. They are early evidence showing how CEOT can organize real-world patterns.
+
+Case 1: Johnson & Johnson Tylenol recall
+
+CEOT classification:
+Trust-building correction
+
+J&J faced a severe crisis after cyanide-laced Tylenol capsules caused deaths in Chicago in 1982. The company recalled products, accepted major short-term cost, relaunched with safer packaging, and later recovered market share.
+
+CEOT interpretation:
+This case suggests that costly correction can help rebuild Trust Capital.
+
+
+Case 2: Toyota unintended acceleration
+
+CEOT classification:
+Mixed correction after trust damage
+
+Toyota faced a major safety crisis involving recalls, public concern, legal penalties, and findings that it had misled consumers and regulators. Toyota later corrected under institutional pressure and survived as a major firm.
+
+CEOT interpretation:
+This case shows that economic actors may damage trust and still partially recover through correction, oversight, and institutional repair.
+
+
+Case 3: Volkswagen Dieselgate
+
+CEOT classification:
+Trust-consuming concealment
+
+Volkswagen used defeat-device software to pass emissions tests while vehicles emitted higher pollution during normal driving. The company faced criminal and civil penalties, regulatory backlash, and major financial costs.
+
+CEOT interpretation:
+This case suggests that profit protected through concealment can create severe Distrust Tax.
+
+
+Case 4: Takata airbag crisis
+
+CEOT classification:
+Severe trust-consuming order failure
+
+Takata's defective airbag inflators led to massive recalls, legal penalties, restitution, and severe institutional consequences.
+
+CEOT interpretation:
+This case shows how trust-consuming conduct can escalate beyond reputation damage into organizational order failure.
+
+
+============================================================
+9. THE CEOT SEVERITY GRADIENT
+============================================================
+
+The four cases suggest a severity gradient:
+
+1. Trust-building correction
+   Example: J&J Tylenol
+
+2. Mixed correction after trust damage
+   Example: Toyota unintended acceleration
+
+3. Trust-consuming concealment
+   Example: Volkswagen Dieselgate
+
+4. Severe trust-consuming order failure
+   Example: Takata airbag crisis
+
+This matters because real cases are not simply good or bad.
+
+CEOT allows cases to be classified by degree, mechanism, and institutional consequence.
+
+
+============================================================
+10. WHAT CEOT CLAIMS
+============================================================
+
+CEOT claims that:
+
+1. Profit is necessary but not sufficient.
+2. Economic success should be judged by whether it preserves future cooperation.
+3. Trust Capital and Distrust Tax are useful diagnostic concepts.
+4. Accumulated Optionality can become either renewal capacity or domination capacity.
+5. Trust-building profit and trust-consuming profit should be distinguished.
+6. Durable order is different from short-term survival.
+7. The preliminary cases are consistent with CEOT's mechanism.
+
+
+============================================================
+11. WHAT CEOT DOES NOT CLAIM
+============================================================
+
+CEOT does not claim that:
+
+1. All profit is bad.
+2. Profit should be rejected.
+3. Trust alone explains all economic outcomes.
+4. The theory has been statistically proven.
+5. The four cases validate the theory completely.
+6. Market share is identical to trust.
+7. Legal penalties are the full measure of Distrust Tax.
+8. Firm survival is the same as durable order.
+9. CEOT replaces existing economics.
+10. CEOT explains every economic phenomenon.
+
+CEOT is a research framework, not a finished economic law.
+
+
+============================================================
+12. WHY CEOT MATTERS
+============================================================
+
+CEOT matters because many modern economic problems involve short-term gain that damages long-term order.
+
+Examples include:
+
+- platform domination,
+- financial opacity,
+- regulatory evasion,
+- product-safety concealment,
+- exploitation of workers,
+- erosion of customer trust,
+- environmental externalities,
+- and institutional capture.
+
+CEOT gives a language for asking:
+
+Is this profit building trust or consuming trust?
+
+Is this capital creating future choice or closing it?
+
+Is this strategy creating durable cooperation or future backlash?
+
+
+============================================================
+13. CURRENT RESEARCH STATUS
+============================================================
+
+CEOT is currently a working paper and research framework.
+
+The theory has been conceptually clarified.
+
+Preliminary comparative evidence has begun.
+
+The current case coding is author-coded and source-linked, but it has not yet been independently tested by multiple coders.
+
+This means the evidence is:
+
+- preliminary,
+- transparent,
+- auditable,
+- open to revision,
+- not yet final validation.
+
+Future work should include:
+
+- more cases,
+- better data,
+- independent coding,
+- formal modeling,
+- and empirical testing.
+
+
+============================================================
+14. ONE-SENTENCE SUMMARY
+============================================================
+
+CEOT argues that profit becomes durable economic order only when the way profit is gained preserves trust, keeps future choice contestable, and strengthens the institutions needed for continued cooperation.
+
+
+============================================================
+15. FINAL PUBLIC MESSAGE
+============================================================
+
+Profit is not enough.
+
+A gain that destroys trust may become a future cost.
+
+A strategy that hides risk may become institutional backlash.
+
+A firm that survives may still damage economic order.
+
+A market that produces profit may still consume the conditions of future cooperation.
+
+CEOT is an attempt to study this transition carefully:
+
+from profit,
+to strategy,
+to trust,
+to institutional order,
+or to distrust tax and failure.
+
+
+============================================================
+END OF SHORT PUBLIC SUMMARY
+============================================================

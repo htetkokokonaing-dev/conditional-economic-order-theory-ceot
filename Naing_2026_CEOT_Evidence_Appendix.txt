@@ -1,0 +1,488 @@
+CEOT PUBLIC-RELEASE EVIDENCE APPENDIX
+
+Project:
+Profit Is Not Enough:
+Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order
+
+Author:
+Htet Ko Ko Naing
+
+Framework:
+Conditional Economic Order Theory (CEOT)
+
+Document Type:
+Public-Release Evidence Appendix
+
+Version:
+1.0
+
+Date:
+2026-05-24
+
+Related Master Manuscript:
+Profit_Is_Not_Enough_CEOT_Revision_5_4_With_Transparency_Note.txt
+
+Related Evidence Files:
+- CEOT_Stage2_Evidence_Spreadsheet_Audited.xlsx
+- CEOT_Stage_2_Four_Case_Synthesis.txt
+- CEOT_Source_Bibliography_Verification_Log.txt
+- CEOT_Single_Coder_Transparency_Protocol.txt
+
+
+============================================================
+PUBLIC-RELEASE NOTE
+============================================================
+
+This appendix summarizes the preliminary case evidence for Conditional Economic Order Theory (CEOT). It is written for public release, so it is shorter and cleaner than the full research appendices.
+
+This appendix does not claim to prove CEOT.
+
+It presents preliminary comparative evidence showing how CEOT can organize real-world corporate crisis cases through the distinction between:
+
+1. trust-building profit, and
+2. trust-consuming profit.
+
+The case coding is author-coded and preliminary. Independent intercoder reliability testing has not yet been completed. Each score is linked to source-verified claims in the audited evidence spreadsheet.
+
+Correct status:
+Preliminary, source-linked, author-coded evidence.
+
+Incorrect status:
+Statistically proven or independently validated theory.
+
+
+============================================================
+1. WHAT CEOT IS TESTING HERE
+============================================================
+
+CEOT argues that profit is necessary but not sufficient. The deeper question is whether profit preserves or damages the conditions of future cooperation.
+
+This appendix tests one CEOT mechanism:
+
+Trust-building profit vs trust-consuming profit.
+
+Trust-building profit:
+Profit, recovery, or survival gained through quality, reliability, transparency, correction, credible commitment, and institutional follow-through.
+
+Trust-consuming profit:
+Profit, market position, or survival gained or protected through concealment, manipulation, opacity, regulatory deception, risk-shifting, hidden externalities, or delayed correction.
+
+CEOT expectation:
+
+A timely, credible, corrective response may impose short-term cost but preserve or rebuild trust capital.
+
+A concealment, delay, or manipulation strategy may protect short-term gain but increase long-term distrust tax through legal penalties, regulatory scrutiny, reputational damage, compliance costs, monitoring, and legitimacy loss.
+
+
+============================================================
+2. CASES INCLUDED
+============================================================
+
+This appendix summarizes four cases:
+
+1. Johnson & Johnson Tylenol recall
+2. Volkswagen Dieselgate
+3. Toyota unintended acceleration
+4. Takata airbag crisis
+
+These cases were selected because they involve public trust, product credibility, safety or regulatory risk, institutional response, and long-term reputational consequences.
+
+They are not a statistically representative sample.
+
+They are preliminary comparative cases.
+
+
+============================================================
+3. FOUR-CASE SUMMARY
+============================================================
+
+Table 1. CEOT Case Classification
+
+Case                          CEOT Classification
+----------------------------------------------------------------------------------------------------
+J&J Tylenol                   Trust-building correction
+
+Toyota unintended acceleration Mixed correction after trust damage
+
+Volkswagen Dieselgate          Trust-consuming concealment
+
+Takata airbag crisis           Severe trust-consuming order failure
+
+
+============================================================
+4. CASE 1: J&J TYLENOL
+============================================================
+
+CEOT classification:
+Trust-building correction.
+
+Short case summary:
+In 1982, seven people died after taking cyanide-laced Tylenol capsules in Chicago. Tylenol's market share fell sharply. Johnson & Johnson recalled 31 million bottles, spent about $100 million, relaunched the product with tamper-proof packaging, and later recovered market share.
+
+Source-supported facts used:
+- Seven deaths linked to cyanide-laced Tylenol capsules.
+- Tylenol had about 35% of the analgesic market before the crisis.
+- Market share fell to about 7%.
+- J&J recalled about 31 million bottles.
+- Recall cost was about $100 million.
+- Tylenol relaunched with tamper-proof packaging.
+- Market share recovered to about 30% by mid-1983 and about 35% by year-end.
+
+CEOT interpretation:
+J&J absorbed short-term cost to protect public trust and rebuild future cooperation. This is a candidate case of trust-building correction.
+
+CEOT pattern:
+Crisis -> costly correction -> product-safety follow-through -> trust-capital recovery.
+
+Important limitation:
+The crisis was caused by external criminal tampering, not internal misconduct. Therefore, this case tests trust repair after external shock, not voluntary correction after internal wrongdoing.
+
+
+============================================================
+5. CASE 2: TOYOTA UNINTENDED ACCELERATION
+============================================================
+
+CEOT classification:
+Mixed correction after trust damage.
+
+Short case summary:
+Toyota faced a major unintended-acceleration crisis connected to sticky pedal and pedal-entrapment defects. Toyota recalled nearly eight million U.S. vehicles in 2009-2010. A NHTSA/NASA study found no electronic cause of unintended high-speed acceleration. Toyota paid civil penalties and later entered a deferred prosecution agreement with a $1.2 billion financial penalty. U.S. government sources stated that Toyota misled consumers and regulators by concealing and making deceptive statements about two safety issues.
+
+Source-supported facts used:
+- Nearly eight million U.S. vehicles recalled in 2009-2010.
+- NHTSA/NASA found no electronic cause of unintended high-speed acceleration.
+- Toyota paid $48.8 million in civil penalties.
+- DOJ announced a $1.2 billion deferred prosecution agreement.
+- DOJ stated Toyota misled consumers and regulators.
+- An independent monitor was imposed.
+
+CEOT interpretation:
+Toyota is not a pure trust-building case. It is a mixed case. The company experienced trust damage, legal penalty, and oversight, but also survived and corrected under institutional pressure.
+
+CEOT pattern:
+Safety crisis -> misleading communication -> legal penalty -> monitor/correction -> partial order recovery.
+
+Important limitation:
+Toyota's survival does not automatically mean full trust recovery. More direct data are needed on brand trust, sales recovery, profitability, and long-term consumer confidence.
+
+
+============================================================
+6. CASE 3: VOLKSWAGEN DIESELGATE
+============================================================
+
+CEOT classification:
+Trust-consuming concealment.
+
+Short case summary:
+Volkswagen used defeat-device software in diesel vehicles to pass emissions testing while emitting higher pollution during normal driving. U.S. government sources identified approximately 590,000 affected model year 2009-2016 diesel vehicles in the United States. Volkswagen agreed to plead guilty to three criminal felony counts and pay major criminal and civil penalties. Later estimates placed global Dieselgate-related costs above $34 billion in fines, penalties, and settlements.
+
+Source-supported facts used:
+- Approximately 590,000 affected U.S. diesel vehicles.
+- Defeat-device software used to evade emissions tests.
+- Certain vehicles emitted nitrogen oxides up to 40 times legal standards during normal operation.
+- Volkswagen agreed to plead guilty to three criminal felony counts.
+- Volkswagen agreed to pay a $2.8 billion criminal penalty.
+- Volkswagen agreed to a $1.5 billion civil settlement.
+- Global Dieselgate costs were later summarized as over $34 billion in fines, penalties, and settlements.
+
+CEOT interpretation:
+Volkswagen protected market strategy through concealment and regulatory deception. This created a severe distrust tax: penalties, settlements, oversight, reputational damage, compliance burden, and institutional backlash.
+
+CEOT pattern:
+Profit/market strategy -> concealment -> regulatory exposure -> legal penalty -> distrust tax.
+
+Important limitation:
+Volkswagen survived as a major company. CEOT does not claim that trust-consuming profit always destroys the firm. It claims that trust-consuming conduct raises distrust tax and damages conditions of durable order.
+
+
+============================================================
+7. CASE 4: TAKATA AIRBAG CRISIS
+============================================================
+
+CEOT classification:
+Severe trust-consuming order failure.
+
+Short case summary:
+Takata's defective airbag inflators led to one of the largest and most complex vehicle safety recalls. U.S. sources identify approximately 67 million recalled Takata air bags in the United States. Recalled air bags could explode when deployed, causing serious injury or death. Takata agreed to plead guilty to wire fraud and pay $1 billion in criminal penalties. DOT-OIG sources reported allegations involving changed test results.
+
+Source-supported facts used:
+- Approximately 67 million Takata air bags recalled in the United States.
+- Recalled air bags could explode when deployed, causing serious injury or death.
+- Takata agreed to plead guilty to wire fraud.
+- Takata agreed to pay $1 billion in criminal penalties.
+- The penalty included $975 million in restitution, a $25 million fine, and three years' probation.
+- Three Takata executives were charged with wire fraud and conspiracy.
+- DOT-OIG reported allegations involving changed test results.
+
+CEOT interpretation:
+Takata is a candidate case of severe trust-consuming conduct. The crisis involved defective safety products, legal penalty, restitution, alleged test-data manipulation, massive recall, and supplier-level order failure.
+
+CEOT pattern:
+Defective safety product -> test/result manipulation allegations -> massive recall -> legal penalty -> supplier-level order failure.
+
+Important limitation:
+More source verification is needed on bankruptcy, restructuring, acquisition, global recall totals, and long-term industry effects before making final empirical claims.
+
+
+============================================================
+8. CEOT SEVERITY GRADIENT
+============================================================
+
+The four cases suggest a severity gradient.
+
+Table 2. CEOT Severity Gradient
+
+Level     Pattern                                      Case
+----------------------------------------------------------------------------------------------------
+1         Trust-building correction                    J&J Tylenol
+
+2         Mixed correction after trust damage           Toyota unintended acceleration
+
+3         Trust-consuming concealment                   Volkswagen Dieselgate
+
+4         Severe trust-consuming order failure          Takata airbag crisis
+
+This gradient matters because CEOT should not divide cases into simply good or bad.
+
+Real cases can be:
+- trust-building,
+- mixed,
+- delayed,
+- externally corrected,
+- trust-consuming,
+- legally punished,
+- partially recovered,
+- or severely collapsed.
+
+
+============================================================
+9. PUBLIC-RELEASE CODING SUMMARY
+============================================================
+
+Table 3. Simplified CEOT Coding Summary
+
+Variable                         J&J     Toyota     Volkswagen     Takata
+----------------------------------------------------------------------------------------------------
+Trust-building response           High    Medium     Low            Low
+
+Trust-consuming behavior          Low     Medium     High           High
+
+Crisis transparency               High    Low        Low            Low
+
+Corrective action                 High    Medium     Low            Low
+
+Institutional follow-through      High    Medium     Medium         Medium
+
+Distrust tax                      Low     Medium     High           High
+
+Trust-capital recovery            High    Medium     Low            Low
+
+Durability / order outcome        High    Medium     Low            Low
+
+Note:
+The full audited spreadsheet contains the underlying 0-3 scores, source links, claim IDs, confidence levels, and limitations.
+
+
+============================================================
+10. PRELIMINARY FINDINGS
+============================================================
+
+Finding 1:
+Corrective transparency appears associated with trust recovery.
+
+The clearest example is J&J Tylenol, where costly recall and product-safety correction were followed by market-share recovery.
+
+Finding 2:
+Concealment and regulatory deception appear associated with higher distrust tax.
+
+The clearest example is Volkswagen Dieselgate, where deception led to criminal and civil penalties, regulatory backlash, and major financial cost.
+
+Finding 3:
+Cases are not binary.
+
+Toyota shows that an actor can damage trust and still partially recover through recall, legal settlement, monitoring, and institutional correction.
+
+Finding 4:
+Severe trust-consuming conduct can threaten organizational order.
+
+Takata shows a severe pattern where defective safety products, fraud, recall scale, and legal penalty correspond to supplier-level order failure.
+
+Finding 5:
+Firm survival is not the same as durable order.
+
+Volkswagen and Toyota survived. CEOT distinguishes survival from trust recovery, legitimacy repair, and durable order.
+
+
+============================================================
+11. WHAT THIS APPENDIX SUPPORTS
+============================================================
+
+This appendix supports CEOT at the level of preliminary evidence organization.
+
+It supports the following limited claims:
+
+1. CEOT can organize real-world cases using trust-building and trust-consuming mechanisms.
+
+2. The four cases are consistent with the claim that crisis response type matters.
+
+3. Trust-building correction may help rebuild trust capital.
+
+4. Trust-consuming concealment may increase distrust tax.
+
+5. Institutional correction often arrives after trust has already been consumed.
+
+6. Durable order is different from short-term survival.
+
+7. CEOT is empirically usable as a diagnostic framework.
+
+
+============================================================
+12. WHAT THIS APPENDIX DOES NOT PROVE
+============================================================
+
+This appendix does not prove CEOT.
+
+It does not show statistical causation.
+
+It does not show that trust-building correction always leads to recovery.
+
+It does not show that trust-consuming behavior always destroys a firm.
+
+It does not claim that legal penalties are the complete measure of distrust tax.
+
+It does not claim that market share is the same as trust.
+
+It does not claim that the current author-coded scores are final.
+
+It does not claim that independent coders have replicated the coding.
+
+The correct claim is:
+
+The four cases provide preliminary evidence consistent with CEOT's proposed mechanism.
+
+
+============================================================
+13. METHODOLOGICAL TRANSPARENCY
+============================================================
+
+The case coding is currently single-coder and author-coded.
+
+Independent coders were not available at this stage.
+
+To reduce subjectivity, each score in the full research package is linked to:
+
+- source-verified claims,
+- claim IDs,
+- confidence levels,
+- an explicit 0-3 codebook,
+- coding rationale,
+- stated limitations,
+- and further verification needs.
+
+The current coding should be read as:
+
+- preliminary,
+- transparent,
+- auditable,
+- source-linked,
+- open to revision,
+- not yet independently reliability-tested.
+
+Intercoder reliability testing remains future work.
+
+
+============================================================
+14. MAIN LIMITATIONS
+============================================================
+
+1. The cases are not statistically representative.
+
+2. The cases differ by industry, crisis origin, regulation, and time horizon.
+
+3. Market share is only a proxy for trust recovery.
+
+4. Legal penalties are only visible parts of distrust tax.
+
+5. Brand trust and consumer confidence data are incomplete.
+
+6. Case coding is author-coded and preliminary.
+
+7. Alternative explanations remain possible.
+
+8. More direct data are needed before stronger empirical claims can be made.
+
+
+============================================================
+15. SOURCE STATUS
+============================================================
+
+The full source verification is contained in:
+
+CEOT_Source_Bibliography_Verification_Log.txt
+
+The full audited evidence table is contained in:
+
+CEOT_Stage2_Evidence_Spreadsheet_Audited.xlsx
+
+Core source categories:
+
+J&J Tylenol:
+- Knowledge at Wharton
+- Harvard Business School
+
+Volkswagen Dieselgate:
+- U.S. Environmental Protection Agency
+- U.S. Department of Justice
+- International Council on Clean Transportation
+
+Toyota unintended acceleration:
+- U.S. Department of Transportation
+- U.S. Department of Justice
+- U.S. DOT Office of Inspector General
+
+Takata airbag crisis:
+- National Highway Traffic Safety Administration
+- U.S. Department of Justice
+- U.S. DOT Office of Inspector General
+- Consumer Reports for consumer-facing context
+
+
+============================================================
+16. PUBLIC-RELEASE DISCLAIMER
+============================================================
+
+Suggested disclaimer:
+
+This evidence appendix presents preliminary comparative case evidence for Conditional Economic Order Theory. The cases are used to illustrate and test CEOT's diagnostic categories, not to provide statistical proof. The current coding is author-coded, source-linked, and transparent, but it has not yet undergone independent intercoder reliability testing. The evidence should therefore be read as preliminary support for further research, not as final validation of the theory.
+
+
+============================================================
+17. CONCLUSION
+============================================================
+
+This appendix summarizes the first public-facing evidence base for CEOT.
+
+The four cases suggest a useful pattern:
+
+J&J Tylenol shows trust-building correction.
+
+Toyota shows mixed correction after trust damage.
+
+Volkswagen shows trust-consuming concealment.
+
+Takata shows severe trust-consuming order failure.
+
+The evidence does not prove CEOT.
+
+It shows that CEOT can organize real-world cases in a disciplined and auditable way.
+
+That is the correct public-release claim.
+
+Profit is not enough.
+Theory alone is not enough.
+Evidence has begun, and it remains preliminary.
+
+
+============================================================
+END OF PUBLIC-RELEASE EVIDENCE APPENDIX
+============================================================

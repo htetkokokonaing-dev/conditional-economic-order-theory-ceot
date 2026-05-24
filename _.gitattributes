@@ -1,0 +1,7 @@
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.png binary
+*.txt text eol=lf
+*.md text eol=lf
+*.cff text eol=lf

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Profit Is Not Enough: Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order"
+authors:
+  - family-names: "Naing"
+    given-names: "Htet Ko Ko"
+    orcid: "https://orcid.org/0009-0000-6140-0495"
+year: 2026
+date-released: "2026-05-24"
+doi: "10.5281/zenodo.20365770"
+url: "https://doi.org/10.5281/zenodo.20365770"
+version: "Public release v1.0"
+type: report
+abstract: "This working paper introduces Conditional Economic Order Theory (CEOT), a conceptual and diagnostic framework for analyzing how economic gain becomes durable order or deteriorates into fragility, domination, or crisis."
+keywords:
+  - "Conditional Economic Order Theory"
+  - "CEOT"
+  - "economic order"
+  - "trust capital"
+  - "distrust tax"
+  - "accumulated optionality"
+  - "institutional economics"
+  - "transaction cost economics"
+  - "social capital"
+  - "economic durability"
+  - "crisis recovery"
+  - "corporate governance"
+  - "strategic behavior"
+  - "domination risk"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/htetkokokonaing-dev/conditional-economic-order-theory-ceot"

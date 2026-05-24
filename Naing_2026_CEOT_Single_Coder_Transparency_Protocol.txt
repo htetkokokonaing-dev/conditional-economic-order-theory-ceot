@@ -1,0 +1,441 @@
+CEOT SINGLE-CODER TRANSPARENCY PROTOCOL
+
+Project:
+Profit Is Not Enough:
+Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order
+
+Author:
+Htet Ko Ko Naing
+
+Framework:
+Conditional Economic Order Theory (CEOT)
+
+Document Type:
+Methodological Transparency Protocol
+
+Version:
+1.0
+
+Date:
+2026-05-24
+
+Related Files:
+- Profit_Is_Not_Enough_CEOT_Revision_5_3_With_Appendices_C_D.txt
+- CEOT_Stage2_Evidence_Spreadsheet_Audited.xlsx
+- CEOT_Coding_Reliability_Test_Plan.txt
+- CEOT_Blank_Coding_Sheet.xlsx
+- CEOT_Coding_Reliability_Results_Template.xlsx
+
+
+============================================================
+1. PURPOSE OF THIS PROTOCOL
+============================================================
+
+This protocol clarifies how CEOT handles coding transparency when independent coders are not yet available.
+
+The CEOT Stage 2 evidence package currently uses author-coded preliminary analysis. This is acceptable at the current research-framework stage if the limitation is stated clearly and the coding process is made transparent.
+
+The purpose of this protocol is to prevent overclaiming.
+
+CEOT does not currently claim that its case coding has passed intercoder reliability testing. Instead, it claims a more limited and honest status:
+
+CEOT currently uses a single-coder transparent coding procedure. Each coding score is linked to source-verified claims, confidence levels, coding rules, and stated limitations. Intercoder reliability testing remains a future methodological step.
+
+
+============================================================
+2. CURRENT CODING STATUS
+============================================================
+
+Current status:
+Single-coder preliminary coding.
+
+What this means:
+The current 0-3 scores for J&J, Volkswagen, Toyota, and Takata were assigned by the author using the CEOT codebook and source-verified claim ledger.
+
+What this does not mean:
+The scores have not yet been independently replicated by outside coders.
+
+Therefore, the coding should be described as:
+
+- preliminary,
+- transparent,
+- source-linked,
+- author-coded,
+- open to revision,
+- not yet independently reliability-tested.
+
+Recommended wording:
+
+"The case coding in this version is author-coded and preliminary. To reduce subjectivity, each score is linked to source-verified claims, a stated codebook rule, confidence levels, and limitations. Independent intercoder reliability testing is planned as a future methodological step."
+
+
+============================================================
+3. WHY SINGLE-CODER CODING IS STILL USEFUL
+============================================================
+
+Single-coder coding is not useless. It is common in early-stage theory-building, pilot case analysis, and exploratory qualitative research.
+
+It is useful when:
+
+1. The theory is still being developed.
+2. The purpose is exploratory rather than confirmatory.
+3. Each score is tied to explicit evidence.
+4. The codebook is visible.
+5. The limitations are acknowledged.
+6. The author does not claim statistical proof.
+7. Future reliability testing is identified.
+
+CEOT satisfies these conditions at the current stage.
+
+The coding is therefore legitimate as preliminary evidence organization, but not as final empirical validation.
+
+
+============================================================
+4. WHAT CLAIMS ARE ALLOWED
+============================================================
+
+The following claims are allowed:
+
+1. CEOT provides a preliminary coding framework for comparative cases.
+
+2. The four cases can be organized using CEOT variables.
+
+3. The current evidence is consistent with CEOT's distinction between trust-building profit and trust-consuming profit.
+
+4. J&J appears to be a candidate case of trust-building correction.
+
+5. Volkswagen appears to be a candidate case of trust-consuming concealment.
+
+6. Toyota appears to be a mixed case of trust damage followed by partial correction.
+
+7. Takata appears to be a severe trust-consuming case involving supplier-level order failure.
+
+8. The coding is transparent and linked to source-verified claims.
+
+9. Intercoder reliability testing remains future work.
+
+10. CEOT is empirically usable but not yet empirically proven.
+
+Recommended phrase:
+
+"The evidence is consistent with CEOT, but it does not yet establish CEOT as a statistically validated theory."
+
+
+============================================================
+5. WHAT CLAIMS ARE NOT ALLOWED
+============================================================
+
+The following claims should not be made:
+
+1. CEOT has been empirically proven.
+
+2. CEOT has been statistically validated.
+
+3. The coding is objective beyond dispute.
+
+4. The coding has been independently replicated.
+
+5. The 0-3 scores are final.
+
+6. The case evidence proves causal relationships.
+
+7. Market share is the same as trust.
+
+8. Legal penalties are the complete measure of distrust tax.
+
+9. Firm survival is the same as durable economic order.
+
+10. The four cases are enough to validate the theory.
+
+Avoid wording such as:
+
+"CEOT proves that trust-building firms always recover."
+
+"CEOT statistically demonstrates that concealment causes collapse."
+
+"These cases validate CEOT."
+
+Better wording:
+
+"These cases provide preliminary evidence consistent with CEOT's proposed mechanism."
+
+
+============================================================
+6. SINGLE-CODER PROCEDURE
+============================================================
+
+The single-coder coding procedure has five steps.
+
+Step 1:
+Collect source-verified claims.
+
+Each case must have claim IDs connected to sources.
+
+Example:
+J4 = J&J spent about $100 million recalling 31 million bottles.
+V6 = Volkswagen agreed to pay a $2.8 billion criminal penalty.
+
+Step 2:
+Assign each claim to CEOT variables.
+
+Example:
+J4 supports Trust-building response and Corrective action.
+V6 supports Distrust tax.
+
+Step 3:
+Apply the 0-3 codebook.
+
+Example:
+Trust-building response:
+0 = absent
+1 = weak
+2 = moderate / incomplete
+3 = timely, costly, public, credible, and institutionalized
+
+Step 4:
+Record coding rationale.
+
+Every score should have a short explanation.
+
+Step 5:
+Record limitations.
+
+Every score should state what evidence is missing or uncertain.
+
+This makes the coding auditable even without independent coders.
+
+
+============================================================
+7. TRANSPARENCY REQUIREMENTS
+============================================================
+
+Each coded score should include:
+
+1. Case name
+2. CEOT variable
+3. Score
+4. Claim IDs used
+5. Source confidence
+6. Coding rationale
+7. Limitation
+8. Further verification needed
+
+Example:
+
+Case:
+Volkswagen Dieselgate
+
+Variable:
+Trust-consuming behavior
+
+Score:
+3
+
+Claim IDs:
+V2, V3, V8
+
+Rationale:
+EPA and DOJ sources describe defeat-device software, emissions-test manipulation, misleading regulators/customers, concealment, obstruction, and false statements.
+
+Limitation:
+This coding relies heavily on U.S. official legal/regulatory sources and should be supplemented later with internal corporate and international sources.
+
+Further verification:
+Add Volkswagen annual reports, court documents, and brand-trust data.
+
+
+============================================================
+8. HOW TO PRESENT THE CURRENT CASE CODING
+============================================================
+
+In the manuscript, use this presentation style:
+
+"Table X reports preliminary author-coded CEOT scores. The scores are not presented as final or independently replicated. They are included to demonstrate how CEOT variables can organize source-verified evidence. Each score is linked to a claim ledger and codebook. Future work should test intercoder reliability."
+
+This protects the work from overclaiming while still making the evidence useful.
+
+
+============================================================
+9. LIMITATIONS OF SINGLE-CODER ANALYSIS
+============================================================
+
+Limitation 1:
+Author bias
+
+The theory creator may unconsciously score cases in ways that support the theory.
+
+Mitigation:
+Make claim IDs, sources, and codebook rules visible.
+
+Limitation 2:
+Interpretive subjectivity
+
+Some variables require judgment.
+
+Mitigation:
+Record uncertainty and use conservative scores where evidence is incomplete.
+
+Limitation 3:
+No intercoder reliability
+
+No independent agreement has yet been measured.
+
+Mitigation:
+Keep reliability testing as future work and avoid validation claims.
+
+Limitation 4:
+Evidence gaps
+
+Some variables lack direct data.
+
+Mitigation:
+Mark proxy measures clearly.
+
+Example:
+Market share is a proxy for trust recovery, not trust itself.
+
+Limitation 5:
+Case selection
+
+The four cases were selected because they are relevant and well-documented, not because they form a statistically representative sample.
+
+Mitigation:
+Call the evidence preliminary and comparative.
+
+
+============================================================
+10. FUTURE INTERCODER RELIABILITY PLAN
+============================================================
+
+Intercoder reliability testing remains future work.
+
+When independent coders become available, use:
+
+1. CEOT_Blank_Coding_Sheet.xlsx
+2. CEOT_Coding_Reliability_Results_Template.xlsx
+3. CEOT_Coding_Reliability_Test_Plan.txt
+
+Minimum future test:
+- 2 independent coders
+- 4 cases
+- 10 variables
+- 40 coding decisions per coder
+- compare exact agreement and adjacent agreement
+
+Ideal future test:
+- 3 to 5 coders
+- blind coding
+- exact agreement
+- adjacent agreement
+- optional Krippendorff's alpha
+- codebook revision round
+
+Until then, CEOT should remain in the category:
+
+Single-coder transparent preliminary evidence framework.
+
+
+============================================================
+11. RECOMMENDED MANUSCRIPT INSERT
+============================================================
+
+The following paragraph should be added to the main CEOT manuscript, preferably near the evidence appendices or methodology note:
+
+"Methodological Transparency Note: The case coding in Appendices C and D is author-coded and preliminary. Independent coders were not available at this stage. To reduce subjectivity, each score is linked to source-verified claims, confidence levels, an explicit 0-3 codebook, and stated limitations. The coding should therefore be read as transparent preliminary evidence organization, not as independently replicated empirical validation. Intercoder reliability testing remains a future methodological step."
+
+
+============================================================
+12. RECOMMENDED APPENDIX NOTE
+============================================================
+
+The following shorter note may be placed before the case coding tables:
+
+"Note on Coding Status: The following scores are single-coder preliminary scores. They are included to show how CEOT variables organize source-verified evidence. They should not be interpreted as final, objective, or statistically validated scores."
+
+
+============================================================
+13. CURRENT PACKAGE STATUS AFTER THIS PROTOCOL
+============================================================
+
+Current CEOT status:
+
+Stage 1:
+Completed.
+
+Stage 2:
+Initiated with four source-supported cases.
+
+Coding status:
+Single-coder transparent preliminary coding.
+
+Reliability status:
+Intercoder reliability not yet tested.
+
+Evidence status:
+Preliminary comparative evidence.
+
+Research status:
+Conceptual-diagnostic framework with auditable early evidence.
+
+Public-release caution:
+State clearly that evidence is preliminary and author-coded.
+
+
+============================================================
+14. NEXT STEP AFTER THIS PROTOCOL
+============================================================
+
+Recommended next file:
+
+CEOT_Public_Release_Evidence_Appendix.txt
+
+Purpose:
+Create a shorter, cleaner version of Appendices C and D for public release.
+
+Why:
+The current evidence appendices are detailed and research-oriented. A public release should include a concise evidence appendix that:
+
+- summarizes the four cases,
+- includes source status,
+- shows the CEOT severity gradient,
+- states single-coder limitation,
+- avoids overclaiming,
+- points to the full evidence spreadsheet for audit.
+
+Alternative next step:
+
+Update the main manuscript to Revision 5.4 by inserting the Methodological Transparency Note into the evidence section.
+
+Recommended order:
+
+1. Create this protocol.
+2. Insert transparency note into main manuscript as Revision 5.4.
+3. Create public-release evidence appendix.
+4. Prepare clean DOCX/PDF later.
+
+
+============================================================
+15. FINAL STATEMENT
+============================================================
+
+Lack of independent coders does not stop CEOT.
+
+It changes the methodological status.
+
+CEOT should not claim independent coding reliability yet. But it can honestly claim transparent, source-linked, author-coded preliminary evidence.
+
+That is enough for the current stage.
+
+The correct academic posture is:
+
+Clear theory.
+Auditable evidence.
+Honest limitation.
+Future reliability testing.
+
+This is stronger than pretending the limitation does not exist.
+
+
+============================================================
+END OF PROTOCOL
+============================================================

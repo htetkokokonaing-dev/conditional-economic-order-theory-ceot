@@ -1,0 +1,319 @@
+CEOT RELEASE METADATA AND ABSTRACT
+
+Project:
+Profit Is Not Enough:
+Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order
+
+Author:
+Htet Ko Ko Naing
+
+ORCID:
+0009-0000-6140-0495
+
+Email:
+nanglieng17@gmail.com
+
+Document Type:
+Working Paper / Research Framework
+
+Version Status:
+Public-Release Draft
+
+Date:
+2026-05-24
+
+DOI:
+https://doi.org/10.5281/zenodo.20365770
+
+
+============================================================
+1. FULL TITLE
+============================================================
+
+Profit Is Not Enough:
+Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order
+
+
+============================================================
+2. SHORT TITLE
+============================================================
+
+Conditional Economic Order Theory
+
+
+============================================================
+3. ABBREVIATED TITLE
+============================================================
+
+CEOT
+
+
+============================================================
+4. AUTHOR INFORMATION
+============================================================
+
+Htet Ko Ko Naing
+ORCID: 0009-0000-6140-0495
+Email: nanglieng17@gmail.com
+
+
+============================================================
+5. DOCUMENT TYPE
+============================================================
+
+Working Paper / Research Framework
+
+Suggested repository category:
+Economics, Political Economy, Institutional Economics, Business Ethics, Management, Organizational Studies, Social Theory
+
+
+============================================================
+6. ABSTRACT
+============================================================
+
+This working paper introduces Conditional Economic Order Theory (CEOT), a conceptual and diagnostic framework for explaining how economic gain may or may not become durable economic order. CEOT begins from the claim that profit is necessary but not sufficient: the deeper test of economic success is whether profit preserves the conditions of future cooperation, trust, participation, institutional credibility, and renewal.
+
+The theory develops a transition sequence from scarcity, choice, opportunity cost, incentive, perception, strategic interaction, capital, and order. Its central diagnostic concepts are Trust Capital, Distrust Tax, Accumulated Optionality, Fair-Enough Distribution, and the distinction between trust-building profit and trust-consuming profit. CEOT argues that profit becomes durable order only when trust-building effects are strong enough to offset the distrust, enforcement, and legitimacy costs created by trust-consuming conduct, when accumulated optionality remains contestable, and when credible institutions convert private gain into renewable cooperation.
+
+The manuscript positions CEOT in relation to transaction cost economics, institutional economics, social capital theory, political economy, game theory, behavioral economics, and financial instability theory. It also includes preliminary comparative evidence from four corporate crisis cases: Johnson & Johnson's Tylenol recall, Volkswagen Dieselgate, Toyota unintended acceleration, and the Takata airbag crisis. The case evidence is author-coded, source-linked, preliminary, and not yet independently reliability-tested. CEOT is therefore presented as a research framework requiring further source verification, empirical testing, formal modeling, and independent coding.
+
+
+============================================================
+7. SHORT ABSTRACT
+============================================================
+
+Conditional Economic Order Theory (CEOT) argues that profit is necessary but not sufficient. The real test of economic success is whether profit becomes durable economic order by preserving trust, cooperation, legitimacy, and institutional renewal. The theory introduces Trust Capital, Distrust Tax, Accumulated Optionality, Fair-Enough Distribution, and the distinction between trust-building profit and trust-consuming profit. Preliminary comparative evidence from J&J Tylenol, Volkswagen Dieselgate, Toyota unintended acceleration, and Takata airbag crisis suggests that corrective transparency may support trust recovery, while concealment and manipulation may increase distrust tax. The evidence is preliminary and author-coded, not final empirical validation.
+
+
+============================================================
+8. KEYWORDS
+============================================================
+
+Conditional Economic Order Theory
+CEOT
+Profit
+Durable Economic Order
+Trust Capital
+Distrust Tax
+Accumulated Optionality
+Fair-Enough Distribution
+Institutional Economics
+Transaction Costs
+Economic Trust
+Corporate Crisis
+Strategic Behavior
+Economic Order
+Legitimacy
+Business Ethics
+Political Economy
+Organizational Trust
+Crisis Recovery
+Regulatory Failure
+
+
+============================================================
+9. SUGGESTED CITATION
+============================================================
+
+Naing, Htet Ko Ko. 2026. Profit Is Not Enough: Conditional Economic Order Theory and the Transition from Gain to Durable Economic Order. Working Paper / Research Framework. Zenodo. https://doi.org/10.5281/zenodo.20365770.
+
+
+============================================================
+10. SHORT CITATION
+============================================================
+
+Naing (2026), Profit Is Not Enough.
+
+
+============================================================
+11. RECOMMENDED FILE NAME
+============================================================
+
+Naing_2026_CEOT_Working_Paper.pdf
+
+
+============================================================
+12. EVIDENCE STATUS
+============================================================
+
+The evidence included in the manuscript is preliminary comparative evidence.
+
+The four cases are used to test whether CEOT can organize real-world evidence through the distinction between trust-building profit and trust-consuming profit.
+
+The current evidence is:
+
+- source-linked,
+- author-coded,
+- transparent,
+- preliminary,
+- auditable,
+- open to revision,
+- not yet independently reliability-tested,
+- not statistical proof.
+
+The evidence should not be described as final empirical validation.
+
+
+============================================================
+13. METHODOLOGICAL DISCLAIMER
+============================================================
+
+This manuscript presents a conceptual and diagnostic theory of economic durability. The case evidence included in the appendices is preliminary and comparative, not a completed statistical test. The current coding is author-coded and source-linked, but it has not yet undergone independent intercoder reliability testing. CEOT should therefore be treated as a research framework requiring further source verification, case expansion, formal modeling, independent coding, and empirical testing.
+
+
+============================================================
+14. PUBLIC-RELEASE DISCLAIMER
+============================================================
+
+This working paper does not claim to prove CEOT. It proposes CEOT as a conceptual-diagnostic framework and provides preliminary comparative evidence consistent with its core mechanism. Readers should treat the evidence as early-stage, source-linked, and open to revision.
+
+
+============================================================
+15. REPOSITORY DESCRIPTION
+============================================================
+
+This working paper introduces Conditional Economic Order Theory (CEOT), a conceptual and diagnostic framework for explaining how profit may become durable economic order or deteriorate into distrust, domination, and institutional failure. The paper develops the concepts of Trust Capital, Distrust Tax, Accumulated Optionality, Fair-Enough Distribution, and trust-building versus trust-consuming profit. It includes preliminary comparative evidence from four corporate crisis cases and identifies future research directions for empirical testing, coding reliability, and formal modeling.
+
+
+============================================================
+16. SUGGESTED ZENODO / OSF DESCRIPTION
+============================================================
+
+Conditional Economic Order Theory (CEOT) is a conceptual and diagnostic framework for studying the transition from economic gain to durable economic order. This working paper argues that profit is necessary but not sufficient: economic success becomes durable only when it preserves trust, cooperation, institutional credibility, and future participation. The paper introduces Trust Capital, Distrust Tax, Accumulated Optionality, Fair-Enough Distribution, and the distinction between trust-building and trust-consuming profit. Preliminary source-linked case evidence is included, but the theory remains open to further empirical testing and formal development.
+
+
+============================================================
+17. SUGGESTED SSRN CATEGORY
+============================================================
+
+Primary:
+Economics Research Network / Political Economy / Institutional & Transition Economics
+
+Possible secondary categories:
+Corporate Governance
+Law and Economics
+Management
+Organizational Behavior
+Business Ethics
+Regulation
+Social Capital
+
+
+============================================================
+18. SUGGESTED AUDIENCE
+============================================================
+
+Primary audience:
+- economists,
+- institutional economists,
+- political economists,
+- management scholars,
+- business ethics researchers,
+- corporate governance researchers,
+- social theory researchers.
+
+Secondary audience:
+- policymakers,
+- business strategists,
+- organizational leaders,
+- crisis-management researchers,
+- public-interest researchers.
+
+
+============================================================
+19. WHAT THE PAPER CLAIMS
+============================================================
+
+The paper claims that:
+
+1. Profit is necessary but not sufficient for durable economic order.
+2. Economic gain should be evaluated by whether it preserves future cooperation.
+3. Trust Capital and Distrust Tax can be used as diagnostic concepts.
+4. Accumulated Optionality can become either renewal capacity or domination capacity.
+5. Trust-building profit and trust-consuming profit should be distinguished.
+6. The four preliminary cases are consistent with CEOT's diagnostic mechanism.
+7. CEOT is a research framework, not a completed empirical law.
+
+
+============================================================
+20. WHAT THE PAPER DOES NOT CLAIM
+============================================================
+
+The paper does not claim that:
+
+1. CEOT is empirically proven.
+2. CEOT is statistically validated.
+3. The four cases prove causation.
+4. All profit is trust-damaging.
+5. Firm survival equals durable order.
+6. Market share equals trust.
+7. Legal penalties are the full measure of distrust tax.
+8. CEOT replaces existing economics.
+9. CEOT explains every economic phenomenon.
+10. The current coding has been independently replicated.
+
+
+============================================================
+21. RECOMMENDED RELEASE ORDER
+============================================================
+
+Recommended order:
+
+1. Final audit of PDF and DOCX.
+2. Upload PDF to Zenodo or OSF.
+3. Use this metadata file for title, abstract, keywords, and description.
+4. Archive spreadsheet and supporting evidence files separately or as supplementary materials.
+5. Post a short public summary on ResearchGate, Academia, Medium, or a personal website.
+6. Later, develop a revised version after feedback and further evidence work.
+
+
+============================================================
+22. SUPPLEMENTARY FILES TO INCLUDE IF UPLOADING
+============================================================
+
+Recommended supplementary files:
+
+1. CEOT_Stage2_Evidence_Spreadsheet_Audited.xlsx
+2. CEOT_Source_Bibliography_Verification_Log.txt
+3. CEOT_Public_Release_Evidence_Appendix.txt
+4. CEOT_Single_Coder_Transparency_Protocol.txt
+
+Optional supplementary files:
+
+1. CEOT_Stage_2_Four_Case_Synthesis.txt
+2. CEOT_Coding_Reliability_Test_Plan.txt
+3. CEOT_Blank_Coding_Sheet.xlsx
+4. CEOT_Coding_Reliability_Results_Template.xlsx
+
+
+============================================================
+23. FINAL PUBLIC-RELEASE POSITIONING
+============================================================
+
+Best positioning:
+
+"This is a working paper proposing a new conceptual-diagnostic framework in economics and political economy, supported by preliminary comparative evidence."
+
+Avoid positioning:
+
+"This paper proves a new economic law."
+
+"This theory has been empirically validated."
+
+"This framework replaces institutional economics or transaction cost economics."
+
+Use careful language:
+
+- proposes,
+- develops,
+- argues,
+- suggests,
+- preliminary evidence,
+- consistent with,
+- diagnostic framework,
+- future empirical testing.
+
+
+============================================================
+END OF RELEASE METADATA
+============================================================
